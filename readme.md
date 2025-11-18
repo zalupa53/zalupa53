@@ -1,6 +1,6 @@
 Вот HTML-описание для GitHub профиля индийского C++ разработчика:
 
-```html
+html
 <div align="center">
 
 # 👋 Namaste! I'm [Your Name]
@@ -31,78 +31,69 @@ public:
         std::cout << "• System programming\n";
     }
 };
-```
+🛠️ Tech Stack
+💻 Programming Languages
+https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%252B%252B&logoColor=white
+https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
+https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black
+https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white
 
-## 🛠️ Tech Stack
+🔧 Technologies & Frameworks
+https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white
+https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white
+https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white
+https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black
 
-### 💻 Programming Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bash](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+🗄️ Databases
+https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white
+https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white
 
-### 🔧 Technologies & Frameworks
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-## 📊 GitHub Stats
-
+📊 GitHub Stats
 <div align="center">
+https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical&hide_border=true
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical&hide_border=true)
+https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=radical&hide_border=true
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=radical&hide_border=true)
-
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=radical&hide_border=true)
+https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=radical&hide_border=true
 
 </div>
-
-## 🏆 Competitive Programming
-
+🏆 Competitive Programming
 <div align="center">
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/yourusername?theme=dark&font=Karma&ext=contest)
+https://leetcard.jacoblin.cool/yourusername?theme=dark&font=Karma&ext=contest
 
 </div>
+📈 Recent Activity
+<!--START_SECTION:activity--><!--END_SECTION:activity-->
+🎯 Currently Working On
+🔭 System Performance Optimization - Building high-performance C++ applications
 
-## 📈 Recent Activity
+🌱 Learning - Advanced C++20 features and embedded systems programming
 
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
+👯 Looking to collaborate on open-source C++ projects
 
-## 🎯 Currently Working On
+🤔 Exploring - Real-time systems and game development
 
-- 🔭 **System Performance Optimization** - Building high-performance C++ applications
-- 🌱 **Learning** - Advanced C++20 features and embedded systems programming
-- 👯 **Looking to collaborate** on open-source C++ projects
-- 🤔 **Exploring** - Real-time systems and game development
-
-## 📫 Let's Connect!
-
+📫 Let's Connect!
 <div align="center">
+"Code is like humor. When you have to explain it, it's bad." - Cory House
 
-**"Code is like humor. When you have to explain it, it's bad." - Cory House**
+⭐️ From YourName
 
----
-⭐️ From [YourName](https://github.com/yourusername)
-
-</div>
-```
-
+</div> ```
 Этот шаблон включает:
 
-- **Индийскую тематику** (флаг, приветствие "Namaste")
-- **C++ ориентированность** с соответствующими технологиями
-- **Профессиональные бейджи** и статистику
-- **Креативные элементы** как класс C++ в описании
-- **Секции для конкурсного программирования** (популярно в Индии)
-- **Адаптивный дизайн** с центрированием
-- **Места для кастомизации** (имя, ссылки, статистика)
+Индийскую тематику (флаг, приветствие "Namaste")
 
-Вы можете заменить `[Your Name]`, `yourusername` и ссылки на свои реальные данные. Также можно добавить реальную статистику с помощью GitHub Actions.
+C++ ориентированность с соответствующими технологиями
+
+Профессиональные бейджи и статистику
+
+Креативные элементы как класс C++ в описании
+
+Секции для конкурсного программирования (популярно в Индии)
+
+Адаптивный дизайн с центрированием
+
+Места для кастомизации (имя, ссылки, статистика)
+
+Вы можете заменить [Your Name], yourusername и ссылки на свои реальные данные. Также можно добавить реальную статистику с помощью GitHub Actions.
